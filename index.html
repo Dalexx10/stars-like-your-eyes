@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title> ojitos bonitos .💗⭐</title>
+<style>
+/* Fondo negro para todo el jardín */
+body {
+margin: 0;
+background: #000;
+overflow: hidden;
+position: relative;
+height: 100vh;
+font-family: Arial, sans-serif;
+}
+
+/* Estilo común para cada estrella emoji */
+.star {
+position: absolute;
+font-size: 1.5rem;
+color: #ffff66;
+cursor: pointer;
+user-select: none;
+opacity: 0.8;
+transition: transform 0.3s, opacity 0.3s;
+}
+
+.star:hover {
+transform: scale(1.5);
+opacity: 1;
+}
+
+/* Tooltip con mensaje sobre la estrella */
+.star .tooltip {
+visibility: hidden;
+position: absolute;
+bottom: 120%;
+left: 50%;
+transform: translateX(-50%);
+background: rgba(255, 255, 255, 0.9);
+color: #c2185b;
+padding: 4px 8px;
+border-radius: 6px;
+font-size: 0.9rem;
+white-space: nowrap;
+pointer-events: none;
+transition: visibility 0s, opacity 0.3s ease;
+opacity: 0;
+box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+z-index: 100;
+}
+
+.star:hover .tooltip {
+visibility: visible;
+opacity: 1;
+}
+</style>
+</head>
+<body>
+
+<script>
+const mensajes = [
+"Tus ojos son mis estrellas favoritas ⭐️",
+"Tu corazón es muy puro y hermoso ✨",
+"Eres la mujer más hermosa del mundo",
+"Quiero ser el astronauta de tus lunares",
+"Gracias por iluminar mi vida",
+"i won in this life, bc you´re my gf",
+"i won in this life, porque tengo a la mejor novia",
+"i won in this life, bc you´re my gf",
+"Amo cómo haces mi mundo bonito",
+"Contigo todo brilla más",
+".💗⭐",".💗⭐",".💗⭐",".💗⭐",
+"Eres mi deseo hecho realidad, pero mejor porque exites",
+"Tu belleza le gana a las estrellas ⭐️",
+"Brillas más que mil luces ✨",
+"Mi cielo tiene sentido contigo",
+"Sueño contigo cada noche",
+"Gracias por iluminar mi vida",
+"i won in this life, bc you´re my gf",
+"i won in this life, porque tengo a la mejor novia",
+"i won in this life, bc you´re my gf","i won in this life, bc you´re my gf",
+"i won in this life, porque tengo a la mejor novia",
+"i won in this life, bc you´re my gf",
+"Te amo mucho canelita",
+];
+
+// Cantidad de estrellas aleatorias
+const cantidad = 40;
+
+for (let i = 0; i < cantidad; i++) {
+const star = document.createElement('div');
+star.className = 'star';
+star.textContent = '⭐️';
+
+// Posición aleatoria dentro de la pantalla
+star.style.left = `${Math.random() * 100}%`;
+star.style.top = `${Math.random() * 100}%`;
+
+// Mensaje aleatorio
+const tooltip = document.createElement('div');
+tooltip.className = 'tooltip';
+tooltip.textContent = mensajes[Math.floor(Math.random() * mensajes.length)];
+
+star.appendChild(tooltip);
+document.body.appendChild(star);
+}
+</script>
+
+</body>
+</html>
